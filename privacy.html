@@ -25,13 +25,15 @@
 </thead>
 <tbody>
 <tr><td>Bookmarks in the FireDial folder</td><td>They are your sparks</td><td>The browser's bookmarks; your browser's sync, if on</td></tr>
+<tr><td>Your browser's other bookmarks</td><td>Bookmark import, when you choose it</td><td>Read only; the ones you import become sparks</td></tr>
 <tr><td>Website content: previews of pages you add</td><td>The spark's preview</td><td>Extension storage on your device</td></tr>
 <tr><td>Website content: site icons</td><td>The spark's icon</td><td>Extension storage on your device</td></tr>
 <tr><td>Settings and undo history</td><td>Layout, colors, views, undoing changes</td><td>Extension storage on your device</td></tr>
 <tr><td>Backups</td><td>Saving your sparks to a file</td><td>A file in your downloads folder, when you ask for one</td></tr>
-<tr><td>Sparks, views, settings and previews</td><td>Sync between your browsers</td><td>Your Google Drive, only if you turn on Sync</td></tr>
+<tr><td>Sparks, views, settings, previews and site icons</td><td>Sync between your browsers</td><td>Your Google Drive, only if you turn on Sync</td></tr>
 <tr><td>Automatic backups</td><td>A copy before Delete all, Start over or Import</td><td>A FireDial folder in your Google Drive, only with Sync on</td></tr>
 <tr><td>Your Google account's email address</td><td>Shows which account Sync uses</td><td>Extension storage on your device</td></tr>
+<tr><td>Google sign-in token</td><td>Sync's access to your Drive</td><td>Browser memory, gone when the browser closes</td></tr>
 </tbody>
 </table>
 </div>
@@ -42,10 +44,10 @@
 
 <ul>
 <li><p><strong>Search:</strong> text typed into the search box goes to your browser's default search engine, through the browser, as any search from the address bar would.</p></li>
-<li><p><strong>Bookmark import:</strong> only if you allow access to all sites, FireDial loads each imported site's own page to find its icon. No other service is contacted. FireDial keeps that access until you close the browser.</p></li>
-<li><p><strong>Refresh preview:</strong> only when you choose it and allow access to all sites, FireDial opens the page in a tab, takes a new preview and closes the tab. If the page can't be captured, it loads the site's icon instead. FireDial keeps that access until you close the browser.</p></li>
+<li><p><strong>Site icons:</strong> sparks without a preview, or all sparks with Previews set to Icon, show their site's icon. FireDial uses the icon your browser already has first. Only if you allow access to all sites, it loads the site's own home page and icon files to find a better one, without your cookies. No other service is contacted. FireDial asks for that access when you import bookmarks, set Previews to Icon, clear or refresh a preview, turn on Sync, or click "Allow site access" in About → Permissions. It keeps that access until you remove it in your browser's add-on settings.</p></li>
+<li><p><strong>Refresh preview:</strong> only when you choose it and allow access to all sites, FireDial opens the page in a tab, takes a new preview and closes the tab. If the page can't be captured, it loads the site's icon instead.</p></li>
 <li><p><strong>Image from a web page:</strong> only when you click "Load image" and allow access to that site, FireDial loads that image once and keeps it on your device. FireDial keeps that access until you close the browser.</p></li>
-<li><p><strong>Sync:</strong> only if you click "Sync with Google Drive" and sign in to Google. FireDial then keeps your sparks, views, settings and previews in a hidden FireDial folder in your own Google Drive (Google's app data folder), and reads them from there in your other browsers. With Sync on, the backup FireDial saves before Delete all, Start over or Import also goes to a "FireDial" folder in your Drive, where you can see, download and delete it. FireDial can't see any other file in your Drive. The data goes from your browser to Google and back; it never passes through anyone else. Google's privacy policy applies to what's stored there. FireDial's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></li>
+<li><p><strong>Sync:</strong> only if you click "Sync with Google Drive" and sign in to Google. FireDial then keeps your sparks, views, settings, previews and site icons in a hidden FireDial folder in your own Google Drive (Google's app data folder), and reads them from there in your other browsers. With Sync on, the backup FireDial saves before Delete all, Start over or Import also goes to a "FireDial" folder in your Drive, where you can see, download and delete it. FireDial can't see any other file in your Drive. The data goes from your browser to Google and back; it never passes through anyone else. Google's privacy policy applies to what's stored there. FireDial's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p></li>
 </ul>
 
 <p>FireDial makes no other connections.</p>
@@ -58,7 +60,7 @@
 
 <p>Uninstalling FireDial deletes its extension storage. Your browser bookmarks and downloaded backup files stay until you delete them from your device.</p>
 
-<p>If you used Sync, "Delete from Drive" in FireDial's settings deletes the sparks, views, settings and previews FireDial synced to your Google Drive and removes FireDial's access to it. Backups in the "FireDial" folder stay until you delete them in Google Drive. You can also remove it in Google Drive under Settings → Manage apps → FireDial → Delete hidden app data.</p>
+<p>If you used Sync, "Delete from Drive" in FireDial's settings deletes the sparks, views, settings, previews and site icons FireDial synced to your Google Drive and removes FireDial's access to it. Backups in the "FireDial" folder stay until you delete them in Google Drive. You can also remove it in Google Drive under Settings → Manage apps → FireDial → Delete hidden app data.</p>
 
 <h2>Official sources</h2>
 
@@ -72,6 +74,8 @@
 </ul>
 
 <p>Anything else claiming to be FireDial is fake; report it to the organization that hosts it.</p>
+
+<p>FireDial takes no money: no donations, no payments, no sponsors. Anyone asking for money in FireDial's name is a scam.</p>
 
 <h2>Contact</h2>
 
