@@ -12,4 +12,4 @@ GitHub Pages serves `main` from the repo root.
 
 ## Usage
 
-Edit `index.html` or `privacy.html` and push to `main`. Keep `privacy.html` identical to FireDial's `PRIVACY.md`.
+Edit `index.html`, `privacy.html` or `terms.html` and push to `main`.
