@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src https:; frame-src https://accounts.google.com https://login.microsoftonline.com https://login.live.com 'self'; base-uri 'none'; form-action 'none'">
+<title>FireDial test</title>
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="probe.css">
+</head>
+<body>
+<h1>FireDial test</h1>
+<p><button type="button" data-sign-in="google">Google</button> <button type="button" data-sign-in="microsoft">Microsoft</button></p>
+<p><button type="button" id="renew">Renew silently</button> <button type="button" id="again">Renew by redirect</button> <button type="button" id="clear">Clear</button></p>
+<ol id="log"></ol>
+<script src="probe.js"></script>
+</body>
+</html>

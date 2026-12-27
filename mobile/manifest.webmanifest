@@ -1,0 +1,8 @@
+{
+  "name": "FireDial test",
+  "short_name": "FireDial test",
+  "start_url": "/mobile/",
+  "scope": "/mobile/",
+  "display": "standalone",
+  "icons": [{ "src": "../icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
